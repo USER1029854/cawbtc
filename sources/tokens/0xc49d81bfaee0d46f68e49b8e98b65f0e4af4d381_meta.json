@@ -1,0 +1,11 @@
+{
+  "ContractName": "RipioCoin",
+  "CompilerVersion": "v0.8.2+commit.661d1103",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "Implementation": "",
+  "Proxy": "0",
+  "EVMVersion": "Default",
+  "ConstructorArguments": "",
+  "LicenseType": ""
+}

@@ -1,0 +1,11 @@
+{
+  "ContractName": "CErc20Delegator",
+  "CompilerVersion": "v0.8.10+commit.fc410830",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "Implementation": "0xeb9073a6d96d405123d4aa5c26657c54f90474f0",
+  "Proxy": "1",
+  "EVMVersion": "london",
+  "ConstructorArguments": "",
+  "LicenseType": ""
+}

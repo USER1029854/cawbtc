@@ -1,0 +1,11 @@
+{
+  "ContractName": "WBTCPriceFeed",
+  "CompilerVersion": "v0.8.15+commit.e14f2714",
+  "OptimizationUsed": "1",
+  "Runs": "1",
+  "Implementation": "",
+  "Proxy": "0",
+  "EVMVersion": "Default",
+  "ConstructorArguments": "000000000000000000000000fdfd9c85ad200c506cf9e21f1fd8dd01932fbb23000000000000000000000000f4030086522a5beea4988f8ca5b36dbc97bee88c0000000000000000000000000000000000000000000000000000000000000008",
+  "LicenseType": ""
+}

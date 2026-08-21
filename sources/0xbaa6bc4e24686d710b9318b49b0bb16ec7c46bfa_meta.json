@@ -1,0 +1,11 @@
+{
+  "ContractName": "CEther",
+  "CompilerVersion": "v0.8.10+commit.fc410830",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "Implementation": "",
+  "Proxy": "0",
+  "EVMVersion": "Default",
+  "ConstructorArguments": "",
+  "LicenseType": "BSD-3-Clause"
+}

@@ -1,0 +1,11 @@
+{
+  "ContractName": "LaCoin",
+  "CompilerVersion": "v0.8.22+commit.4fc1097e",
+  "OptimizationUsed": "1",
+  "Runs": "1000",
+  "Implementation": "",
+  "Proxy": "0",
+  "EVMVersion": "paris",
+  "ConstructorArguments": "",
+  "LicenseType": ""
+}

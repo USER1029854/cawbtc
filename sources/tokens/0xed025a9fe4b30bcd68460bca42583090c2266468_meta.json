@@ -1,0 +1,11 @@
+{
+  "ContractName": "TransparentUpgradeableProxy",
+  "CompilerVersion": "v0.8.2+commit.661d1103",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "Implementation": "0xc49d81bfaee0d46f68e49b8e98b65f0e4af4d381",
+  "Proxy": "1",
+  "EVMVersion": "Default",
+  "ConstructorArguments": "",
+  "LicenseType": "MIT"
+}

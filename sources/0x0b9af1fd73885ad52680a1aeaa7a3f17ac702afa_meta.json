@@ -1,0 +1,11 @@
+{
+  "ContractName": "Unitroller",
+  "CompilerVersion": "v0.8.10+commit.fc410830",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "Implementation": "0x00dc4965916e03a734190fa382633657c71f867e",
+  "Proxy": "1",
+  "EVMVersion": "london",
+  "ConstructorArguments": "",
+  "LicenseType": ""
+}

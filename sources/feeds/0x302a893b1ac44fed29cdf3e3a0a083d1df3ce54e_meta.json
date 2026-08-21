@@ -1,0 +1,11 @@
+{
+  "ContractName": "ERC1967Proxy",
+  "CompilerVersion": "v0.8.10+commit.fc410830",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "Implementation": "0x6b787016c8aea6e929fba643178e453eaad0f750",
+  "Proxy": "1",
+  "EVMVersion": "london",
+  "ConstructorArguments": "",
+  "LicenseType": ""
+}
